@@ -12,6 +12,7 @@ A Korean automotive sales analytics dashboard that displays "rising models" from
 - Filter options: month selector, nation toggle (domestic/export), min sales slider, exclude new toggle
 - Model cards display rank, brand, model name, sales, MoM changes, rank changes, and Danawa link
 - In-memory sample data generation for Korean car brands (현대, 기아, 제네시스) and import brands (BMW, 벤츠, 아우디, 테슬라, 폭스바겐)
+- Added Netlify deployment support with serverless functions
 
 ## User Preferences
 
